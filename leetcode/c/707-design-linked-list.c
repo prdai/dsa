@@ -39,9 +39,13 @@ void myLinkedListAddAtTail(MyLinkedList* obj, int val) {
         MyLinkedList *newNode = myLinkedListCreate();
         newNode -> value = val;
         MyLinkedList *nextNode = obj;
-        while ((nextNode = obj -> next) == NULL) {
-                nextNode -> next = newNode;
+        while (nextNode != NULL) {
+                if (nextNode -> next == NULL) {
+                        break;
+                }
+                nextNode = nextNode -> next;
         }
+        nextNode -> next = newNode;
         return;
 }
 
