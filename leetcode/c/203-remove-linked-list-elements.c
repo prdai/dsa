@@ -1,3 +1,4 @@
+
 struct ListNode* removeElements(struct ListNode* head, int val) {
     struct ListNode *node = head;
     struct ListNode *prevNode = NULL, *nextNodeRef = NULL;
